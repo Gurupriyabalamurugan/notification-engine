@@ -231,4 +231,5 @@ See [`.env.example`](.env.example) for all settings including mock provider fail
 MOCK_SMS_DOWN=true          # demo SMS outage / partial failure
 MOCK_EMAIL_FAILURE_RATE=0.3 # 30% simulated email failures
 ```
-
+# I included this line to test the branch
+# 30% simulated email failures - line2
